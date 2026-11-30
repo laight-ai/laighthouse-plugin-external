@@ -30,7 +30,7 @@ python gpt/sync_from_claude.py
 | 매니페스트 | `.claude-plugin/plugin.json` | `gpt/.codex-plugin/plugin.json` + 스킬별 `agents/openai.yaml`(원본은 `gpt/agents-meta/`) |
 | MCP | `.mcp.json` (`"type": "http"`) | `gpt/.mcp.json` (`"type": "streamable-http"`) |
 | 훅 | `hooks/hooks.json` (`${CLAUDE_PLUGIN_ROOT}`) | `gpt/hooks/hooks.json` (`${PLUGIN_ROOT}`, 접미 매칭 matcher) — 스크립트(`save_responses.py`·`capture_*.py`·`ad_performance_domain.py`)는 같은 파일. SessionStart(compact) 등록은 Claude판에만 있어 GPT판은 압축 뒤 도메인 규칙을 다시 넣지 않는다 |
-| SKILL.md | 원본 | 첫 제목 아래 ChatGPT/Codex 환경 안내만 추가(스킬 계열별 — 훅이 없는 웹 Chat에서의 응답 저장 방법) |
+| SKILL.md | 원본 | 첫 제목 아래 ChatGPT/Codex 환경 안내 추가(스킬 계열별 — 훅이 없는 웹 Chat에서의 응답 저장 방법), 평가 주체 "Claude의 평가"를 "ChatGPT의 평가"로 바꾼다 |
 
 ## 설치 A — 플러그인 (ChatGPT 데스크톱 Work 모드 / Codex)
 
