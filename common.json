@@ -1,5 +1,5 @@
 {
-  "version": "v5.0.2",
+  "version": "v5.1.0",
   "targets": [
     {
       "root": ".",
@@ -12,6 +12,7 @@
         "skills/nextmonth-budget-planning",
         "skills/media-mix-backtest-check",
         "skills/app-guide",
+        "skills/mix-upload",
         "hooks/save_responses.py",
         "hooks/capture_ad_performance.py",
         "skills/overall-summary",
