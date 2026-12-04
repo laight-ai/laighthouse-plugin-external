@@ -1,6 +1,6 @@
 interface:
   display_name: "예산안 백테스트 점검"
-  short_description: "과거 달의 예산안을 그때 데이터로 다시 계산해 매체별 배분이 상식적으로 말이 되는지 점검합니다(성과 검증 아님)."
+  short_description: "과거 달의 예산안을 그때 데이터로 다시 계산해 매체별 배분을 업무 지침의 세 기준으로 판정합니다."
   brand_color: "#3F8F73"
 
 policy:
@@ -23,6 +23,12 @@ dependencies:
     - type: "mcp"
       value: "get_media_mix_plan"
       description: "백테스트 예산안 결과(summary)를 조회합니다."
+    - type: "mcp"
+      value: "get_media_mix_reward_curves"
+      description: "위험으로 판정된 매체가 포화 구간인지 효율 곡선으로 확인합니다."
+    - type: "mcp"
+      value: "list_promotions"
+      description: "자사 프로모션 일정을 조회합니다(일회성 개선 · 작년과 다른 시기 확인)."
     - type: "mcp"
       value: "get_brand_list"
       description: "접근 가능한 브랜드 목록을 조회합니다(브랜드명이 거절됐을 때만)."
