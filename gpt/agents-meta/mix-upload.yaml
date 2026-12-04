@@ -1,0 +1,22 @@
+interface:
+  display_name: "믹스 업로드"
+  short_description: "미디어 믹스 엑셀을 읽어 브랜드의 한 달 예산·목표 변경안을 만들고, 승인 화면에서 저장하게 합니다."
+  brand_color: "#3F8F73"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "get_brand_list"
+      description: "정확한 브랜드명을 확인합니다."
+    - type: "mcp"
+      value: "get_monthly_target_grid"
+      description: "그 달에 저장된 예산·목표와 디멘션 키·매체·수수료를 조회합니다."
+    - type: "mcp"
+      value: "list_monthly_target_dimension_values"
+      description: "마트 디멘션 키의 값 후보를 조회합니다."
+    - type: "mcp"
+      value: "plan_monthly_target_import"
+      description: "믹스 행으로 월 예산·목표 변경안을 만들고 승인 화면을 띄웁니다(저장하지 않음)."
