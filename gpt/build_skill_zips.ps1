@@ -209,7 +209,7 @@ Write-Host ""
 
 $failed = 0
 # 저장 훅이 남긴 응답만 읽는 스킬 — 훅이 없는 웹 Chat에서는 동작하지 않으므로 zip을 만들지 않는다
-$HookOnly = @('media-mix-backtest-check')
+$HookOnly = @('media-mix-backtest-check', 'midmonth-budget-adjustment')
 
 foreach ($dir in $skillDirs) {
     $name    = $dir.Name

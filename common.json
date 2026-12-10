@@ -1,5 +1,5 @@
 {
-  "version": "v6.2.0",
+  "version": "v6.4.0",
   "targets": [
     {
       "root": ".",
@@ -11,6 +11,7 @@
         "skills/weather-impact",
         "skills/nextmonth-budget-planning",
         "skills/media-mix-backtest-check",
+        "skills/midmonth-budget-adjustment",
         "skills/app-guide",
         "skills/mix-upload",
         "hooks/save_responses.py",

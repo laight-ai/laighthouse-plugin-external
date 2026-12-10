@@ -1,0 +1,31 @@
+interface:
+  display_name: "월중 예산 조정"
+  short_description: "이번 달 남은 날의 예산을 매체별로 다시 배분하고 월말 예상 성과와 목표에 필요한 예산 범위를 보여 줍니다."
+  brand_color: "#3F8F73"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "list_media_mix_metrics"
+      description: "배분에 쓸 비용·성과 지표 후보를 조회합니다."
+    - type: "mcp"
+      value: "get_ad_performance"
+      description: "이번 달 1일부터 기준일까지의 매체별 실적을 조회합니다."
+    - type: "mcp"
+      value: "get_target_progress_v2"
+      description: "이번 달 예산과 성과 목표를 조회합니다."
+    - type: "mcp"
+      value: "list_media_mix_plans"
+      description: "이미 계산한 월중 계획이 있는지 확인합니다(조직에 따라 없을 수 있음)."
+    - type: "mcp"
+      value: "start_media_mix_plan"
+      description: "확인받은 조건으로 남은 기간 배분 계산을 시작합니다(as_of_date 포함)."
+    - type: "mcp"
+      value: "get_media_mix_plan"
+      description: "남은 기간 배분과 월중 판단 보조(mid_month)를 조회합니다."
+    - type: "mcp"
+      value: "get_brand_list"
+      description: "접근 가능한 브랜드 목록을 조회합니다(브랜드명이 거절됐을 때만)."
