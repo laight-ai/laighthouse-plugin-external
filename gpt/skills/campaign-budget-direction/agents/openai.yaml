@@ -13,4 +13,4 @@ dependencies:
       description: "캠페인 하나의 예산 방향·다음 변경폭·일별 광고비와 ROAS를 조회합니다."
     - type: "mcp"
       value: "get_ad_performance"
-      description: "캠페인 이름을 찾을 때만 캠페인 목록을 조회합니다."
+      description: "캠페인 이름을 찾거나 대행 수수료율을 읽을 때 조회합니다."
