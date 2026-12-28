@@ -1,5 +1,5 @@
 {
-  "version": "v6.6.2",
+  "version": "v6.7.0",
   "targets": [
     {
       "root": ".",
@@ -33,6 +33,12 @@
         "hooks/capture_change_raw.py",
         "hooks/ad_performance_domain.py",
         "hooks/ad_performance_domain.md"
+      ]
+    },
+    {
+      "root": "gpt",
+      "include": [
+        "assets"
       ]
     }
   ]

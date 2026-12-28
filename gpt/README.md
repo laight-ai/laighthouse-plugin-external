@@ -20,7 +20,7 @@ python gpt/sync_from_claude.py
 
 | 배포 형태 | 대상 | 훅 |
 |---|---|---|
-| **플러그인** (`gpt/.codex-plugin/plugin.json` + `.mcp.json` + `hooks/` + `skills/`) | ChatGPT 데스크톱 Work 모드, Codex — 레포 루트 `.agents/plugins/marketplace.json`(로컬 마켓플레이스)로 설치 | 응답 저장 훅 동작(`/hooks`에서 신뢰 필요) |
+| **플러그인** (`gpt/.codex-plugin/plugin.json` + `.mcp.json` + `assets/`(아이콘, laighthouse-plugin-common 사본) + `hooks/` + `skills/`) | ChatGPT 데스크톱 Work 모드, Codex — 레포 루트 `.agents/plugins/marketplace.json`(로컬 마켓플레이스)로 설치 | 응답 저장 훅 동작(`/hooks`에서 신뢰 필요) |
 | **스킬 zip** (`build_skill_zips.ps1` 산출물) | chatgpt.com 웹 Chat — 스킬 하나씩 업로드, MCP는 설정에서 커넥터로 연결 | 없음 — 모델이 받은 응답을 직접 파일로 저장 |
 
 ## Claude판과 다른 점
